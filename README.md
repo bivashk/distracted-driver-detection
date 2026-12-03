@@ -11,8 +11,6 @@
 
 > Classifies **10 distracted driving behaviors** from dashboard camera images using a **custom ResNet50 implementation built from scratch in Keras** — including manual `convolutional_block` and `identity_block` definitions, `glorot_uniform` initialization, and LOGO cross-validation strategy.
 
-[🔙 Back to Main Repository](https://github.com/shsarv/Machine-Learning-Projects)
-
 </div>
 
 ---
@@ -231,8 +229,8 @@ Distracted Driver Detection/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/shsarv/Machine-Learning-Projects.git
-cd "Machine-Learning-Projects/Distracted Driver Detection"
+git clone https://github.com/bivashk/distracted-driver-detection.git
+cd distracted-driver-detection
 ```
 
 ### 2. Download the dataset from Kaggle
@@ -288,8 +286,6 @@ jupyter notebook distracted_driver_detection.ipynb
 
 <div align="center">
 
-Part of the [Machine Learning Projects](https://github.com/shsarv/Machine-Learning-Projects) collection by [Sarvesh Kumar Sharma](https://github.com/shsarv)
-
-⭐ Star the main repo if this helped you!
+Originally published in the [Machine Learning Projects](https://github.com/shsarv/Machine-Learning-Projects) collection by [Sarvesh Kumar Sharma](https://github.com/shsarv)
 
 </div>
